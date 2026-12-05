@@ -1,0 +1,13 @@
+{
+  "standard": "3GPP TS 38.211 5G NR FR1 (30 kHz SCS, 1024-FFT)",
+  "sample_rate_hz": 30720000.0,
+  "true_symbol_offset": 184,
+  "detected_symbol_offset": 183,
+  "timing_error_samples": 1,
+  "true_cfo_hz": 4120.0,
+  "estimated_cfo_hz": 4155.84,
+  "cfo_error_hz": 35.84,
+  "true_pci": 428,
+  "detected_pci": 428,
+  "pci_lock_verified": true
+}
