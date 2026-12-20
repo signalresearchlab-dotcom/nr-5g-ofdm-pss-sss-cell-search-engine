@@ -8,3 +8,7 @@ An industrial-grade **3GPP TS 38.211 5G NR Physical-Layer Receiver** implementin
 - **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
 - **Organization:** [Signal Research Lab](https://github.io)
 - **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
+
+## Consulting, Custom R&D & Collaboration
+
+![Signal Research Lab — Consulting & Collaboration](SIGNAL_RESEARCH_LAB_SERVICES.png)
